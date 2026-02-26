@@ -1,0 +1,28 @@
+* {
+    margin: 5px;
+    padding: 10px;
+    border: 0px;
+}
+body {
+    background-color: goldenrod;
+    padding: 2px;
+}
+header {
+    background-color: aqua;
+    width: auto;
+    height: 50px;
+}
+nav {
+    background-color: rgb(70, 42, 0);
+}
+section {
+    background-color: rgb(121, 121, 255);
+    width: auto;
+    height: 100px;
+}
+aside {
+    background-color: red;
+}
+footer {
+    background-color: green;
+}
